@@ -11,8 +11,8 @@
 
 ## Other links
 
-* Where to download the bot: https://github.com/GuntharDeNiro/BTCT/releases
-* If you're using Poloniex, please use the community proxy: https://github.com/taniman/gunbotproxycommunity
+* Where to download the bot: [Gunbot downloads](https://github.com/GuntharDeNiro/BTCT/releases)
+* If you're using Poloniex, please use the community proxy: [Gunbot proxy](https://github.com/taniman/gunbotproxycommunity)
 * There are a couple other non-free things that many people use and love:
-  + Amazing GUI and analysis tool by Sjakil: https://gunthygui.com/
-  + Deep education and 1-1 attention for new botters by Gunbot University (GBU): https://gunbotuniversity.com
+  + Amazing GUI and analysis tool by Sjakil: [Gunbot GUI](https://gunthygui.com/)
+  + Deep education and 1-1 attention for new botters by Gunbot University: [GBU](https://gunbotuniversity.com)
