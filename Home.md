@@ -1,6 +1,6 @@
 ## Guides
 
-* [3.3.2 guide (Recommended!)]()
+* [3.3.2 guide (Recommended!)](https://github.com/meesterdude/gbwiki/wiki/Guide-to-3.3.2-(latest-stable))
 * [4.0.2 guide]()
 
 ## Example config files
