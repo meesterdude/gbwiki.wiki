@@ -1,1 +1,6 @@
-Welcome to the gbwiki wiki!
+# Welcome to the gbwiki wiki!
+
+## Guides
+
+## Example config files
+
