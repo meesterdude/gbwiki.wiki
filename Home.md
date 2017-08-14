@@ -6,7 +6,7 @@
 ## Example config files
 
 * [3.3.2 config (Recommended!)](https://github.com/meesterdude/gbwiki/wiki/3.3.2-example-config)
-* [4.0.2 config](https://github.com/meesterdude/gbwiki/wiki/4.0.2-example-config)
+* [4.0.1/4.0.2 config](https://github.com/meesterdude/gbwiki/wiki/4.0.2-example-config)
 
 ## Other links
 
