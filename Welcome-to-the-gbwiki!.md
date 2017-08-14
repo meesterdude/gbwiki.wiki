@@ -1,5 +1,3 @@
-# Welcome to the gbwiki wiki!
-
 ## Guides
 
 * [3.3.2 guide (Recommended!)]()
