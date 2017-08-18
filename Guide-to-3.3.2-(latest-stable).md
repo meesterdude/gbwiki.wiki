@@ -39,8 +39,8 @@ past 5.5%, Gunbot will put in the buy order once the coin goes back up to
 BB strategy: In this strategy, instead of using `EMA(4)` and `EMA(8)`, Gunbot
 uses Bollinger Bands with `length=4, ema=false, stddev=2` (or thereabouts).
 `LOW_BB`/`HIGH_BB` are the percent from the lower/upper band that you want Gunbot
-to act at. Can be negative. 100 is the center band (not 50). This is a nice,
-effective strategy as long as you have good `GAIN`/`BUY_LEVEL` fallbacks.
+to act at. Can be negative. 100% is the full length of the band, so 50/50 is touching in the middle. 
+This is a nice, effective strategy as long as you have good `GAIN`/`BUY_LEVEL` fallbacks.
 Since BB is continuously calculated, this allows Gunbot to ride a coin all 
 the way down until it turns around. [Forum post about BB strategy with pictures](https://gunthy.org/index.php?topic=193.0)
 
