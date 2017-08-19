@@ -5,7 +5,7 @@ may end up with you selling at an extreme loss if these weren't in place.
 - `BUY_LEVEL` uses `EMA (length=4 and length=8)` to determine when to buy. If a 
 coin is `BUY_LEVEL%` below the lowest EMA line, Gunbot will start using a 
 strategy to determine when to buy.
-- It is common to see `BUY_LEVE`L around 3-5, but special cases exist.
+- It is common to see `BUY_LEVEL' around 3-5, but special cases exist.
 - `GAIN` is the percentage ABOVE the purchase price where Gunbot will start using
 a strategy to determine when to sell.
 - It is common to see `GAIN` set around 2-4, but special cases exist.
